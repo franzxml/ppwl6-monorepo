@@ -58,6 +58,7 @@ secret.*
 credentials.*
 *.sqlite3
 *.sqlite
+*.db
 id_rsa
 id_dsa
 id_ecdsa
